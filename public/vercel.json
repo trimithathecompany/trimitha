@@ -24,6 +24,11 @@
       "permanent": true
     },
     {
+      "source": "/services/CareerGPT",
+      "destination": "https://chatgpt.com/g/g-68b2bfda04c481919dfb43b5f0796648-samantha",
+      "permanent": true
+    },
+    {
       "source": "/instagram",
       "destination": "https://www.instagram.com/trimitha.co",
       "permanent": true
